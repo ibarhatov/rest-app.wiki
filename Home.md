@@ -1,1 +1,1 @@
-Welcome to the rest-app wiki!
+This application has been created for educational purposes. This example shows how to configure a simple rest application based on Spring Framework with simple authentification and tests.
