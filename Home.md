@@ -1,1 +1,1 @@
-This application has been created for educational purposes. This example shows how to configure a simple rest application based on Spring Framework with simple authentification and tests.
+This application has been created for educational purposes. This example shows how to configure a simple rest application based on Spring Boot and Gradle with simple authentification and tests.
